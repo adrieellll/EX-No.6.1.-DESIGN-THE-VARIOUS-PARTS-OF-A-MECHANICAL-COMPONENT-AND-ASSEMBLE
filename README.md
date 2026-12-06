@@ -1,6 +1,6 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+## DATE:06/12/2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -25,26 +25,11 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
-
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
-
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
-
+1. First draw the sketches for all the parts like the finger, linkage, base plate, and gear linkage using the given sizes.
+2. Next use extrude to make each 2d drawing into a 3d solid part.
+3. Open a new file and put all the saved parts inside it using derive or insert.
+4. Use move and align commands to fix the parts together in the right place.
+5. Finally change the assembled model into a 2d drawing sheet to show the orthographic views.
 ## INPUT: 
 
 #### LINKAGE
@@ -63,6 +48,9 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+
+<img width="1018" height="623" alt="Screenshot 2026-12-06 160101" src="https://github.com/user-attachments/assets/9470f9ea-6811-4fcb-b486-c31d029e1e14" />
+<img width="1057" height="750" alt="Screenshot 2026-12-06 183036" src="https://github.com/user-attachments/assets/39bdaf28-319c-4f43-a6bf-b69ec0c27cc8" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
