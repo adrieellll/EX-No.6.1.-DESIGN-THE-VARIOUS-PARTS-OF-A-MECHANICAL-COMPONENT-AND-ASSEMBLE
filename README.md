@@ -31,21 +31,11 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 4. Use move and align commands to fix the parts together in the right place.
 5. Finally change the assembled model into a 2d drawing sheet to show the orthographic views.
 ## INPUT: 
+<img width="540" height="457" alt="image" src="https://github.com/user-attachments/assets/c99c6217-c303-4be5-9db2-f70df5ebc244" />
+<img width="335" height="372" alt="image" src="https://github.com/user-attachments/assets/83d382db-f7f7-4c7b-98b6-fed2dba7762b" />
+<img width="536" height="678" alt="image" src="https://github.com/user-attachments/assets/69d0c595-5658-4000-8f5a-b9af3467cb7f" />
+<img width="272" height="316" alt="image" src="https://github.com/user-attachments/assets/7fc92e87-4e92-4d20-ab72-9ee66a744ce5" />
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
-
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
-
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
-
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
-
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
 
